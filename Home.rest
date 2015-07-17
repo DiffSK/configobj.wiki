@@ -1,1 +1,1 @@
-Documentation for ConfigObj can be found at "Read the Docs":http://configobj.readthedocs.org/
+Documentation for ConfigObj can be found at http://configobj.readthedocs.org/
